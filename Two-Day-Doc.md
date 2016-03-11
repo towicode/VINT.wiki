@@ -65,3 +65,26 @@ The lines above explain transitions. By default, any loading command (b,c,x, etc
 line 1 loads the forest background into memory
 line 2 applies the dissolve animation to the forest background, since the background is currently not visible this will apply the 'dissolve in' animation'
 line 3 shows a short hand way of applying an animation to a new character or sprite.
+
+
+# Positions
+
+By default images are show centered horizontally, and their bottom edge touching the bottom of the screen.
+This can be modified to show character movement or simply to place characters at a certain position.
+positions can be altered by either the (a) function or the (c) function for characters.
+
+Here are a few examples of valid transitions
+
+
+    c(jad,jade_spring,fade,right)
+    jad "Hi, I've just faded in the right side of the screen
+    a(jad,move,left)
+    jad "Woah, I was just moved to the left side of the screen"
+    c(jad,right)
+    jad "No animation was applied to me, but I still popped into the right side of the screen"
+
+
+Positions are left, right, center. More customization to come later.
+
+
+# Music and Sound
